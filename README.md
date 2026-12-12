@@ -1,10 +1,12 @@
 # Sorcerer Supreme — VS Code Theme & Mystic Icon Pack
 
 [![VS Code Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-azhar22k.sorcerer--supreme--theme-e2b252?style=flat-square&logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=azhar22k.sorcerer-supreme-theme)
-[![GitHub Release](https://img.shields.io/github/v/release/azhar22k/sorcerer-supreme-vscode-theme?style=flat-square&color=5ad7af)](https://github.com/azhar22k/sorcerer-supreme-vscode-theme/releases/tag/v0.2.0)
+[![GitHub Release](https://img.shields.io/github/v/release/azhar22k/sorcerer-supreme-vscode-theme?style=flat-square&color=5ad7af)](https://github.com/azhar22k/sorcerer-supreme-vscode-theme/releases/tag/v0.2.1)
 [![License: MIT](https://img.shields.io/badge/License-MIT-9e2a2d?style=flat-square)](LICENSE)
 
 A full **Doctor Strange / Sorcerer Supreme** Visual Studio Code extension inspired by the **Sanctum Sanctorum**, **Kamar-Taj**, **Eye of Agamotto**, **Cloak of Levitation**, and **Dark Dimension** — built to match [`sorcerer-supreme-chrome-theme`](https://github.com/azhar22k/sorcerer-supreme-chrome-theme).
+
+![Sorcerer Supreme Theme — Astral Sanctum (Dark) & Kamar-Taj Parchment (Light)](assets/preview-banner.png)
 
 ## Installation
 
@@ -24,15 +26,15 @@ A full **Doctor Strange / Sorcerer Supreme** Visual Studio Code extension inspir
 
 ### 2. Manual Installation from `.vsix`
 
-1. Download `sorcerer-supreme-theme-0.2.0.vsix` from the [GitHub Releases](https://github.com/azhar22k/sorcerer-supreme-vscode-theme/releases/tag/v0.2.0) page (or build it from source with `npx @vscode/vsce package`).
+1. Download `sorcerer-supreme-theme-0.2.1.vsix` from the [GitHub Releases](https://github.com/azhar22k/sorcerer-supreme-vscode-theme/releases/tag/v0.2.1) page (or build it from source with `npx @vscode/vsce package`).
 2. Install the `.vsix` file using either method:
    - **VS Code UI:**
      1. Open the **Extensions** view (`Cmd+Shift+X` / `Ctrl+Shift+X`).
      2. Click the `...` (**Views and More Actions**) menu at the top-right of the Extensions sidebar.
-     3. Choose **Install from VSIX...** and select `sorcerer-supreme-theme-0.2.0.vsix`.
+     3. Choose **Install from VSIX...** and select `sorcerer-supreme-theme-0.2.1.vsix`.
    - **Command Line:**
      ```bash
-     code --install-extension sorcerer-supreme-theme-0.2.0.vsix
+     code --install-extension sorcerer-supreme-theme-0.2.1.vsix
      ```
      *(Use `cursor` or `code-insiders` instead of `code` if installing into Cursor or VS Code Insiders.)*
 3. After installing, press `Cmd+K Cmd+T` / `Ctrl+K Ctrl+T` to choose **Sorcerer Supreme — Astral Sanctum (Dark)** or **Sorcerer Supreme — Kamar-Taj Parchment (Light)**, or run `Sorcerer Supreme: Open Sanctum Portal` from the Command Palette (`Cmd+Shift+P` / `Ctrl+Shift+P`).
@@ -46,6 +48,9 @@ A full **Doctor Strange / Sorcerer Supreme** Visual Studio Code extension inspir
 Every visual area is customized: Title Bar, Command Center, Activity Bar, Side Bar, Sticky Scroll, Breadcrumbs, Tabs, Hover Widgets, Suggest/Autocomplete, Peek View, Bracket Pair Colorization, Diff & Merge Editors, Integrated Terminal ANSI Palette, Status Bar states, Notifications, Settings UI, Git/SCM Graph, Testing, Chat/Inline Chat, and Notebooks.
 
 ### 2. Mystic Gradient SVG File Icon Pack
+
+![Mystic Gradient SVG Icon Pack](assets/preview-icons.png)
+
 - **37 custom gradient-shaded SVG icons** (`icons/sorcerer-supreme-icon-theme.json` + `icons/svg/`):
   - **Seal of the Vishanti** root folder
   - **Eldritch Gold** & **Agamotto** themed folders (`src`, `themes`, `assets`, `scripts`, `tests`)
@@ -77,7 +82,9 @@ sorcerer-supreme-vscode-theme/
 ├── .vscode/
 │   └── launch.json                              # Press F5 to launch Extension Development Host
 ├── assets/
-│   ├── icon.png                                 # Extension icon
+│   ├── icon.png                                 # Extension icon (256x256)
+│   ├── preview-banner.png                       # Dark & Light theme showcase banner
+│   ├── preview-icons.png                        # Mystic SVG Icon Pack preview grid
 │   └── sorcerer-supreme-fx.css                  # Optional animated gradients & hover FX CSS
 ├── icons/
 │   ├── sorcerer-supreme-icon-theme.json         # Mystic SVG File Icon Theme
