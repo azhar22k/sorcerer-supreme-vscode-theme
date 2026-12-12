@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <linearGradient id="folder-assets-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d44d52"/>
+      <stop offset="100%" stop-color="#9e2a2d"/>
+    </linearGradient>
+  </defs>
+  <path d="M3 6.5A2 2 0 0 1 5 4.5h4.3l1.7 2H19a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-11Z" fill="url(#folder-assets-grad)" stroke="#0e0d1a" stroke-width="0.9"/>
+  <path d="M3.5 8.5h17" stroke="#f6e8c6" stroke-opacity="0.45" stroke-width="0.8"/>
+  <polygon points="15.8,11.8 18,15.8 13.6,15.8" fill="#e2b252"/>
+</svg>

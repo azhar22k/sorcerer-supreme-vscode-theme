@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <linearGradient id="file-img-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2b252"/>
+      <stop offset="100%" stop-color="#673081"/>
+    </linearGradient>
+    <linearGradient id="file-img-page" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#25213e"/>
+      <stop offset="100%" stop-color="#141224"/>
+    </linearGradient>
+  </defs>
+  <path d="M5 2.8h9l4.5 4.5v13.9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V3.8a1 1 0 0 1 1-1Z" fill="url(#file-img-page)" stroke="#3d3566" stroke-width="0.9"/>
+  <path d="M14 2.8v4.5h4.5" fill="none" stroke="#e2b252" stroke-opacity="0.7" stroke-width="0.9"/>
+  <circle cx="10.8" cy="7.4" r="1.1" fill="#e2b252"/><path d="M6.8 11l2.4-2.4 2.4 2.4" fill="none" stroke="#5ad7af" stroke-width="1.1"/>
+  <rect x="6" y="13.2" width="12" height="6.8" rx="1.8" fill="url(#file-img-grad)" stroke="#0e0d1a" stroke-width="0.7"/>
+  <text x="12" y="18.1" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="4.5" fill="#fffaf0">IMG</text>
+</svg>

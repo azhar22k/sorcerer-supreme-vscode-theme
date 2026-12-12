@@ -1,0 +1,138 @@
+{
+  "name": "sorcerer-supreme-theme",
+  "displayName": "Sorcerer Supreme Theme",
+  "description": "Full Doctor Strange / Sorcerer Supreme VS Code experience: Astral Sanctum (Dark) & Kamar-Taj Parchment (Light) themes, gradient SVG File Icon Pack, smooth motion & navigation presets, interactive Sanctum Portal, and optional animated CSS FX.",
+  "version": "0.2.0",
+  "publisher": "azhar22k",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#0e0d1a",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/azhar22k/sorcerer-supreme-vscode-theme.git"
+  },
+  "homepage": "https://github.com/azhar22k/sorcerer-supreme-vscode-theme#readme",
+  "bugs": {
+    "url": "https://github.com/azhar22k/sorcerer-supreme-vscode-theme/issues"
+  },
+  "qna": "marketplace",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "icon-theme",
+    "dark",
+    "light",
+    "sorcerer supreme",
+    "doctor strange",
+    "sanctum sanctorum",
+    "kamar-taj"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "sorcerer-supreme-dark",
+        "label": "Sorcerer Supreme — Astral Sanctum (Dark)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sorcerer-supreme-dark-color-theme.json"
+      },
+      {
+        "id": "sorcerer-supreme-light",
+        "label": "Sorcerer Supreme — Kamar-Taj Parchment (Light)",
+        "uiTheme": "vs",
+        "path": "./themes/sorcerer-supreme-light-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "sorcerer-supreme-icons",
+        "label": "Sorcerer Supreme — Mystic Icons",
+        "path": "./icons/sorcerer-supreme-icon-theme.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "sorcererSupreme.openPortal",
+        "title": "Open Sanctum Portal (Live Preview & FX)",
+        "category": "Sorcerer Supreme"
+      },
+      {
+        "command": "sorcererSupreme.toggleMode",
+        "title": "Toggle Dark / Light Theme",
+        "category": "Sorcerer Supreme"
+      },
+      {
+        "command": "sorcererSupreme.applyMotionPreset",
+        "title": "Apply Recommended Motion, Hover & Navigation Settings",
+        "category": "Sorcerer Supreme"
+      },
+      {
+        "command": "sorcererSupreme.activateIconPack",
+        "title": "Activate Sorcerer Supreme Mystic Icons",
+        "category": "Sorcerer Supreme"
+      },
+      {
+        "command": "sorcererSupreme.copyCustomCssPath",
+        "title": "Copy Animated Gradient CSS Path (for Custom CSS Loader)",
+        "category": "Sorcerer Supreme"
+      }
+    ],
+    "walkthroughs": [
+      {
+        "id": "sorcererSupreme.gettingStarted",
+        "title": "Enter the Sanctum Sanctorum",
+        "description": "Configure the Dark/Light themes, Mystic SVG Icon Pack, smooth navigation animations, and optional workbench CSS gradients.",
+        "steps": [
+          {
+            "id": "chooseTheme",
+            "title": "Choose Astral Sanctum (Dark) or Kamar-Taj Parchment (Light)",
+            "description": "Switch between Dark and Light modes anytime from the status bar or Command Palette.\n[Toggle Dark / Light Theme](command:sorcererSupreme.toggleMode)",
+            "media": {
+              "image": "assets/icon.png",
+              "altText": "Sorcerer Supreme Sanctum emblem"
+            }
+          },
+          {
+            "id": "activateIcons",
+            "title": "Enable the Mystic SVG Icon Pack",
+            "description": "Activate custom gradient SVG icons for folders, configs, scripts, docs, and git files.\n[Activate Mystic Icons](command:sorcererSupreme.activateIconPack)",
+            "media": {
+              "image": "assets/icon.png",
+              "altText": "Sorcerer Supreme Mystic Icons"
+            }
+          },
+          {
+            "id": "motionPreset",
+            "title": "Enable Smooth Caret, Hover & Navigation Motion",
+            "description": "Applies native VS Code smooth caret animations, smooth list/editor/terminal scrolling, sticky scroll, and active bracket guides.\n[Apply Motion & Navigation Settings](command:sorcererSupreme.applyMotionPreset)",
+            "media": {
+              "image": "assets/icon.png",
+              "altText": "Smooth navigation and hover motion"
+            }
+          },
+          {
+            "id": "openPortal",
+            "title": "Launch the Interactive Sanctum Portal",
+            "description": "Preview live 60fps Eldritch Mandalas, theme colors, and copy the optional animated CSS gradients path for Custom CSS & JS Loader.\n[Open Sanctum Portal](command:sorcererSupreme.openPortal)",
+            "media": {
+              "image": "assets/icon.png",
+              "altText": "Sanctum Portal preview"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

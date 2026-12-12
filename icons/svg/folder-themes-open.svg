@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <linearGradient id="folder-themes-open-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d0a5f0"/>
+      <stop offset="100%" stop-color="#7c3b9c"/>
+    </linearGradient>
+  </defs>
+  <path d="M3 6.5A2 2 0 0 1 5 4.5h4.2l1.8 2H19a2 2 0 0 1 2 2v1.5H4.8L3 17V6.5Z" fill="#7c3b9c" stroke="#0e0d1a" stroke-width="0.9"/>
+  <path d="M2.6 10h17.8a1.2 1.2 0 0 1 1.15 1.5l-1.9 6.7a2 2 0 0 1-1.92 1.45H4.3a1.5 1.5 0 0 1-1.45-1.88L4.6 10Z" fill="url(#folder-themes-open-grad)" stroke="#0e0d1a" stroke-width="0.9"/>
+  <circle cx="15.5" cy="14.8" r="2.6" fill="none" stroke="#e2b252" stroke-width="1.1"/>
+  <circle cx="15.5" cy="14.8" r="0.9" fill="#e2b252"/>
+</svg>

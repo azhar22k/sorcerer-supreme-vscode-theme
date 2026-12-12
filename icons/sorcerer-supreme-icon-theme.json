@@ -1,0 +1,268 @@
+{
+  "iconDefinitions": {
+    "file-c": {
+      "iconPath": "./svg/file-c.svg"
+    },
+    "file-css": {
+      "iconPath": "./svg/file-css.svg"
+    },
+    "file-default": {
+      "iconPath": "./svg/file-default.svg"
+    },
+    "file-docker": {
+      "iconPath": "./svg/file-docker.svg"
+    },
+    "file-env": {
+      "iconPath": "./svg/file-env.svg"
+    },
+    "file-eye": {
+      "iconPath": "./svg/file-eye.svg"
+    },
+    "file-git": {
+      "iconPath": "./svg/file-git.svg"
+    },
+    "file-go": {
+      "iconPath": "./svg/file-go.svg"
+    },
+    "file-html": {
+      "iconPath": "./svg/file-html.svg"
+    },
+    "file-img": {
+      "iconPath": "./svg/file-img.svg"
+    },
+    "file-java": {
+      "iconPath": "./svg/file-java.svg"
+    },
+    "file-js": {
+      "iconPath": "./svg/file-js.svg"
+    },
+    "file-jsx": {
+      "iconPath": "./svg/file-jsx.svg"
+    },
+    "file-lock": {
+      "iconPath": "./svg/file-lock.svg"
+    },
+    "file-md": {
+      "iconPath": "./svg/file-md.svg"
+    },
+    "file-py": {
+      "iconPath": "./svg/file-py.svg"
+    },
+    "file-rs": {
+      "iconPath": "./svg/file-rs.svg"
+    },
+    "file-sh": {
+      "iconPath": "./svg/file-sh.svg"
+    },
+    "file-sql": {
+      "iconPath": "./svg/file-sql.svg"
+    },
+    "file-test": {
+      "iconPath": "./svg/file-test.svg"
+    },
+    "file-ts": {
+      "iconPath": "./svg/file-ts.svg"
+    },
+    "file-tsx": {
+      "iconPath": "./svg/file-tsx.svg"
+    },
+    "file-yaml": {
+      "iconPath": "./svg/file-yaml.svg"
+    },
+    "folder-assets": {
+      "iconPath": "./svg/folder-assets.svg"
+    },
+    "folder-assets-open": {
+      "iconPath": "./svg/folder-assets-open.svg"
+    },
+    "folder-closed": {
+      "iconPath": "./svg/folder-closed.svg"
+    },
+    "folder-open": {
+      "iconPath": "./svg/folder-open.svg"
+    },
+    "folder-root": {
+      "iconPath": "./svg/folder-root.svg"
+    },
+    "folder-root-open": {
+      "iconPath": "./svg/folder-root-open.svg"
+    },
+    "folder-scripts": {
+      "iconPath": "./svg/folder-scripts.svg"
+    },
+    "folder-scripts-open": {
+      "iconPath": "./svg/folder-scripts-open.svg"
+    },
+    "folder-src": {
+      "iconPath": "./svg/folder-src.svg"
+    },
+    "folder-src-open": {
+      "iconPath": "./svg/folder-src-open.svg"
+    },
+    "folder-tests": {
+      "iconPath": "./svg/folder-tests.svg"
+    },
+    "folder-tests-open": {
+      "iconPath": "./svg/folder-tests-open.svg"
+    },
+    "folder-themes": {
+      "iconPath": "./svg/folder-themes.svg"
+    },
+    "folder-themes-open": {
+      "iconPath": "./svg/folder-themes-open.svg"
+    }
+  },
+  "folder": "folder-closed",
+  "folderExpanded": "folder-open",
+  "rootFolder": "folder-root",
+  "rootFolderExpanded": "folder-root-open",
+  "file": "file-default",
+  "folderNames": {
+    "src": "folder-src",
+    "source": "folder-src",
+    "lib": "folder-src",
+    "app": "folder-src",
+    "themes": "folder-themes",
+    "theme": "folder-themes",
+    "styles": "folder-themes",
+    "icons": "folder-themes",
+    "assets": "folder-assets",
+    "images": "folder-assets",
+    "img": "folder-assets",
+    "media": "folder-assets",
+    "scripts": "folder-scripts",
+    "bin": "folder-scripts",
+    "tools": "folder-scripts",
+    "test": "folder-tests",
+    "tests": "folder-tests",
+    "__tests__": "folder-tests",
+    "spec": "folder-tests"
+  },
+  "folderNamesExpanded": {
+    "src": "folder-src-open",
+    "source": "folder-src-open",
+    "lib": "folder-src-open",
+    "app": "folder-src-open",
+    "themes": "folder-themes-open",
+    "theme": "folder-themes-open",
+    "styles": "folder-themes-open",
+    "icons": "folder-themes-open",
+    "assets": "folder-assets-open",
+    "images": "folder-assets-open",
+    "img": "folder-assets-open",
+    "media": "folder-assets-open",
+    "scripts": "folder-scripts-open",
+    "bin": "folder-scripts-open",
+    "tools": "folder-scripts-open",
+    "test": "folder-tests-open",
+    "tests": "folder-tests-open",
+    "__tests__": "folder-tests-open",
+    "spec": "folder-tests-open"
+  },
+  "fileExtensions": {
+    "ts": "file-ts",
+    "mts": "file-ts",
+    "cts": "file-ts",
+    "tsx": "file-tsx",
+    "js": "file-js",
+    "mjs": "file-js",
+    "cjs": "file-js",
+    "jsx": "file-jsx",
+    "py": "file-py",
+    "pyi": "file-py",
+    "ipynb": "file-py",
+    "json": "file-eye",
+    "jsonc": "file-eye",
+    "json5": "file-eye",
+    "html": "file-html",
+    "htm": "file-html",
+    "xml": "file-html",
+    "css": "file-css",
+    "scss": "file-css",
+    "sass": "file-css",
+    "less": "file-css",
+    "md": "file-md",
+    "mdx": "file-md",
+    "txt": "file-md",
+    "yaml": "file-yaml",
+    "yml": "file-yaml",
+    "toml": "file-yaml",
+    "ini": "file-yaml",
+    "sh": "file-sh",
+    "bash": "file-sh",
+    "zsh": "file-sh",
+    "fish": "file-sh",
+    "rs": "file-rs",
+    "go": "file-go",
+    "java": "file-java",
+    "kt": "file-java",
+    "c": "file-c",
+    "h": "file-c",
+    "cpp": "file-c",
+    "hpp": "file-c",
+    "cc": "file-c",
+    "sql": "file-sql",
+    "sqlite": "file-sql",
+    "db": "file-sql",
+    "graphql": "file-sql",
+    "gql": "file-sql",
+    "png": "file-img",
+    "jpg": "file-img",
+    "jpeg": "file-img",
+    "gif": "file-img",
+    "webp": "file-img",
+    "svg": "file-img",
+    "ico": "file-img",
+    "env": "file-env",
+    "lock": "file-lock",
+    "test.ts": "file-test",
+    "test.tsx": "file-test",
+    "test.js": "file-test",
+    "test.jsx": "file-test",
+    "spec.ts": "file-test",
+    "spec.js": "file-test",
+    "test.py": "file-test"
+  },
+  "fileNames": {
+    ".gitignore": "file-git",
+    ".gitattributes": "file-git",
+    ".gitmodules": "file-git",
+    ".env": "file-env",
+    ".env.local": "file-env",
+    ".env.development": "file-env",
+    ".env.production": "file-env",
+    "package.json": "file-eye",
+    "package-lock.json": "file-lock",
+    "yarn.lock": "file-lock",
+    "pnpm-lock.yaml": "file-lock",
+    "dockerfile": "file-docker",
+    "docker-compose.yml": "file-docker",
+    "docker-compose.yaml": "file-docker",
+    ".dockerignore": "file-docker",
+    "license": "file-md",
+    "readme.md": "file-md"
+  },
+  "languageIds": {
+    "typescript": "file-ts",
+    "typescriptreact": "file-tsx",
+    "javascript": "file-js",
+    "javascriptreact": "file-jsx",
+    "python": "file-py",
+    "json": "file-eye",
+    "jsonc": "file-eye",
+    "html": "file-html",
+    "css": "file-css",
+    "scss": "file-css",
+    "markdown": "file-md",
+    "yaml": "file-yaml",
+    "shellscript": "file-sh",
+    "rust": "file-rs",
+    "go": "file-go",
+    "java": "file-java",
+    "cpp": "file-c",
+    "c": "file-c",
+    "sql": "file-sql",
+    "dockerfile": "file-docker"
+  },
+  "hidesExplorerArrows": false
+}
